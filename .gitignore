@@ -1,0 +1,7 @@
+# Allow only public files
+*
+!.gitignore
+!README.md
+!LICENSE
+!kb/
+!kb/**
